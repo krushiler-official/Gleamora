@@ -1,0 +1,22 @@
+<resources>
+    <!-- General Strings -->
+    <string name="app_name">Gleamora</string>
+
+    <!-- Login Page -->
+    <string name="login_title">Login</string>
+    <string name="email_hint">Enter Email</string>
+    <string name="password_hint">Enter Password</string>
+    <string name="btn_login" translatable="false">Login</string>
+    <string name="signup_prompt" translatable="false">Don\'t have an account? Sign up</string>
+
+    <!-- Signup Page -->
+    <string name="signup_title" translatable="false">Sign Up</string>
+    <string name="fullname_hint" translatable="false">Enter Full Name</string>
+    <string name="confirm_password_hint" translatable="false">Confirm Password</string>
+    <string name="btn_signup" translatable="false">Sign Up</string>
+    <string name="login_prompt" translatable="false">Already have an account? Login</string>
+    <string name="slogan_text" translatable="false">Be Glamorous with Gleamora</string>
+
+    <!-- Language Options -->
+    <string name="language_prompt" translatable="false">Choose Language</string>
+</resources>

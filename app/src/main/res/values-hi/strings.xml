@@ -1,0 +1,22 @@
+<resources>
+    <!-- General Strings -->
+    <string name="app_name">ग्लेमोरा</string>
+
+    <!-- Login Page -->
+    <string name="login_title">लॉगिन</string>
+    <string name="email_hint">ईमेल दर्ज करें</string>
+    <string name="password_hint">पासवर्ड दर्ज करें</string>
+    <string name="btn_login">लॉगिन</string>
+    <string name="signup_prompt">खाता नहीं है? साइन अप करें</string>
+
+    <!-- Signup Page -->
+    <string name="signup_title">साइन अप</string>
+    <string name="fullname_hint">पूरा नाम दर्ज करें</string>
+    <string name="confirm_password_hint">पासवर्ड की पुष्टि करें</string>
+    <string name="btn_signup">साइन अप</string>
+    <string name="login_prompt">पहले से खाता है? लॉगिन करें</string>
+    <string name="slogan_text">ग्लेमोरा के साथ आकर्षक बनें</string>
+
+    <!-- Language Options -->
+    <string name="language_prompt">भाषा चुनें</string>
+</resources>

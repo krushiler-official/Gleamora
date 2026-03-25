@@ -1,0 +1,22 @@
+<resources>
+    <!-- General Strings -->
+    <string name="app_name">ગ્લીમોરા</string>
+
+    <!-- Login Page -->
+    <string name="login_title">લૉગિન</string>
+    <string name="email_hint">ઈમેલ દાખલ કરો</string>
+    <string name="password_hint">પાસવર્ડ દાખલ કરો</string>
+    <string name="btn_login">લૉગિન</string>
+    <string name="signup_prompt">ખાતું નથી? સાઇન અપ કરો</string>
+
+    <!-- Signup Page -->
+    <string name="signup_title">સાઇન અપ</string>
+    <string name="fullname_hint">પૂર્ણ નામ દાખલ કરો</string>
+    <string name="confirm_password_hint">પાસવર્ડ પુષ્ટિ કરો</string>
+    <string name="btn_signup">સાઇન અપ</string>
+    <string name="login_prompt">પહેલેથી જ ખાતું છે? લૉગિન કરો</string>
+    <string name="slogan_text">ગ્લીમોરા સાથે ગ્લેમરસ બનો</string>
+
+    <!-- Language Options -->
+    <string name="language_prompt">ભાષા પસંદ કરો</string>
+</resources>

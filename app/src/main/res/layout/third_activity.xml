@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/tb">
+
+    <!-- Signup Title -->
+    <TextView
+        android:id="@+id/signupTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/signup_title"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#604b2d"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="40dp" />
+
+    <!-- Full Name Input -->
+    <EditText
+        android:id="@+id/etFullName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/fullname_hint"
+        android:padding="12dp"
+        android:textColor="#3700B3"
+        android:background="@android:drawable/edit_text"
+        android:layout_below="@id/signupTitle"
+        android:layout_marginTop="30dp" />
+
+    <!-- Email Input -->
+    <EditText
+        android:id="@+id/etEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/email_hint"
+        android:padding="12dp"
+        android:textColor="#3700B3"
+        android:background="@android:drawable/edit_text"
+        android:layout_below="@id/etFullName"
+        android:layout_marginTop="20dp" />
+
+    <!-- Password Input -->
+    <EditText
+        android:id="@+id/etPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/password_hint"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:textColor="#3700B3"
+        android:background="@android:drawable/edit_text"
+        android:layout_below="@id/etEmail"
+        android:layout_marginTop="20dp" />
+
+    <!-- Confirm Password Input -->
+    <EditText
+        android:id="@+id/etConfirmPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/confirm_password_hint"
+        android:inputType="textPassword"
+        android:padding="12dp"
+        android:textColor="#3700B3"
+        android:background="@android:drawable/edit_text"
+        android:layout_below="@id/etPassword"
+        android:layout_marginTop="20dp" />
+
+    <!-- Signup Button -->
+    <Button
+        android:id="@+id/btnSignup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_signup"
+        android:textSize="18sp"
+        android:textColor="#fff"
+        android:backgroundTint="#604b2d"
+        android:layout_below="@id/etConfirmPassword"
+        android:layout_marginTop="30dp" />
+
+    <!-- Login Link -->
+    <TextView
+        android:id="@+id/tvLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/login_prompt"
+        android:textSize="14sp"
+        android:textColor="#604b2d"
+        android:layout_below="@id/btnSignup"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp" />
+</RelativeLayout>

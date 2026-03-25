@@ -1,0 +1,22 @@
+<resources>
+    <!-- General Strings -->
+    <string name="app_name">Gleamora</string>
+
+    <!-- Login Page -->
+    <string name="login_title">登录</string>
+    <string name="email_hint">输入邮箱</string>
+    <string name="password_hint">输入密码</string>
+    <string name="btn_login">登录</string>
+    <string name="signup_prompt">还没有账户？注册</string>
+
+    <!-- Signup Page -->
+    <string name="signup_title">注册</string>
+    <string name="fullname_hint">输入全名</string>
+    <string name="confirm_password_hint">确认密码</string>
+    <string name="btn_signup">注册</string>
+    <string name="login_prompt">已经有账户？登录</string>
+    <string name="slogan_text">与 Gleamora 一起闪耀迷人</string>
+
+    <!-- Language Options -->
+    <string name="language_prompt">选择语言</string>
+</resources>

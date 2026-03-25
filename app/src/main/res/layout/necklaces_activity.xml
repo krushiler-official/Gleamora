@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/nb"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/tvTitleneaklaces"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Neaklace Collection"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#604b2d"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Neaklace 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:background="#e1dacf"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/n1"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="10dp">
+
+                <TextView
+                    android:id="@+id/tvNeaklaceName1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Emerald Pendant Necklace"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklaceDesc1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Elegant emerald pendant necklace for special occasions."
+                    android:textSize="14sp"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklacePrice1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Price: $250"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#D32F2F"/>
+
+                <Button
+                    android:id="@+id/btnBuyNeaklace1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Buy Now"
+                    android:textSize="18sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#604b2d"
+                    tools:ignore="DuplicateIds"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Neaklace 2-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:background="#e1dacf"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/n2"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="10dp">
+
+                <TextView
+                    android:id="@+id/tvNeaklaceName2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gold Circle Necklace"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklaceDesc2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Minimalist gold circle necklace with modern charm."
+                    android:textSize="14sp"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklacePrice2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Price: $300"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#D32F2F"/>
+
+                <Button
+                    android:id="@+id/btnBuyNeaklace2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Buy Now"
+                    android:textSize="18sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#604b2d"
+                    tools:ignore="DuplicateIds"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Neaklace 3-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:background="#e1dacf"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/n3"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="10dp">
+
+                <TextView
+                    android:id="@+id/tvNeaklaceName3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Diamond Teddy Pendant"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklaceDesc3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Luxurious diamond cluster pendant for a glamorous look."
+                    android:textSize="14sp"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklacePrice3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Price: $200"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#D32F2F"/>
+
+                <Button
+                    android:id="@+id/btnBuyNeaklace3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Buy Now"
+                    android:textSize="18sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#604b2d"
+                    tools:ignore="DuplicateIds"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Neaklace 4-->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:background="#e1dacf"
+            android:layout_marginBottom="15dp">
+
+            <ImageView
+                android:layout_width="120dp"
+                android:layout_height="120dp"
+                android:scaleType="centerCrop"
+                android:src="@drawable/n4"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="10dp">
+
+                <TextView
+                    android:id="@+id/tvNeaklaceName4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gold Charm Necklace"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklaceDesc4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Stylish gold charm necklace perfect for everyday wear."
+                    android:textSize="14sp"
+                    android:textColor="#604b2d"/>
+
+                <TextView
+                    android:id="@+id/tvNeaklacePrice4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Price: $400"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="#D32F2F"/>
+
+                <Button
+                    android:id="@+id/btnBuyNeaklace4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Buy Now"
+                    android:textSize="18sp"
+                    android:textColor="#fff"
+                    android:backgroundTint="#604b2d"
+                    tools:ignore="DuplicateIds"/>
+            </LinearLayout>
+        </LinearLayout>
+        <Button
+            android:id="@+id/btnGoToCart"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Go to Cart"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:backgroundTint="#D32F2F"
+            android:layout_marginBottom="30dp" />
+
+
+    </LinearLayout>
+</ScrollView>
